@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Plantillas de Dynamic Media{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="Administración de plantillas de Dynamic Media"
 >abstract="Cree y personalice banners de imagen y texto sobre la marcha, con una interfaz de WYSIWYG fácil de usar, e incruste la URL de Dynamic Media en cualquier aplicación propia o de terceros para lograr experiencias muy atractivas. ¡Pruébelo!"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="Ver vídeo"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="Ver vídeo"
 
 Cree plantillas de Dynamic Media con un editor de plantillas de WYSIWYG e incluya varias capas de imágenes y texto para crear rápidamente banners y folletos, y utilizarlos en aplicaciones descendentes. También puede añadir parámetros a las capas de imágenes y texto incluidos en la plantilla y utilice [URL de Dynamic Media](https://experienceleague.adobe.com/es/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) para actualizar los valores de esas capas en tiempo real.
 
